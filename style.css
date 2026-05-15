@@ -1,0 +1,48 @@
+
+p {
+  color: gray;
+  line-height: 1.8;
+}
+
+.sample-text {
+  color: #333333;        /* 文字色（#RRGGBB形式） */
+  font-size: 16px;       /* 文字サイズ */
+  font-weight: bold;     /* 太字 */
+  text-align: center;    /* 中央揃え */
+}
+
+.card {
+  background-color: #f5f5f5;  /* 背景色 */
+  border: 1px solid #ddd;     /* 枠線（太さ・種類・色） */
+  border-radius: 8px;          /* 角を丸くする */
+  padding: 16px;               /* 内側の余白 */
+  margin: 8px;                 /* 外側の余白 */
+}
+
+.card-list {
+  display: flex;          /* Flexboxを有効にする */
+  gap: 16px;              /* 要素間のスキマ */
+  justify-content: flex-end; /* 横方向の揃え方（中央） */
+}
+ 
+body {
+  font-family: sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 16px;
+  color: #333;
+}
+ 
+h1 {
+  color: #b9d08b;
+  border-bottom: 2px solid #1565c0;
+  padding-bottom: 8px;
+}
+ 
+ul {
+  line-height: 2;
+}
+ 
+a {
+  color: #1565c0;
+}
