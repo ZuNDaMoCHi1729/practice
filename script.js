@@ -16,3 +16,9 @@ reset.addEventListener("click", () => { // reset をクリックしたときに�
   count = 0
   countDisplay.textContent = count
 })
+
+// .env を読み込むために dotenv パッケージを使う
+require('dotenv').config()
+ 
+console.log(process.env.MY_NAME)    // → とんペディア
+console.log(process.env.MY_SECRET)  // → super-secret-value
